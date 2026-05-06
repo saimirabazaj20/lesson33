@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit="return validation();">
+        <div class="name-container">
+            <label for="name" id="name_label">Name:</label>
+            <input type="text" name="name" id="name">
+            <span id="name-error">Please enter a valid name</span>
+        </div>
+        <div class="age-container">
+            <label for="age" id="age_label">Age:</label>
+            <input type="text" name="age" id="age">
+            <span id="age-error">Please enter a valid age</span>
+        </div>
+        <div class="number-container">
+            <label for="number" id="number_label">Phone Number:</label>
+            <input type="text" name="number" id="number">
+            <span id="number-error">Please enter a valid phone number</span>
+        </div>
+        <div class="city-container">
+            <label for="city">City:</label>
+            <select name="city" id="city">
+                <option value="" selected></option>
+                <option value="Prishtine">Prishtine</option>
+                <option value="Prizeren">Prizeren</option>
+                <option value="Ferizaj">Ferizaj</option>
+                <option value="Gjakove">Gjakove</option>
+            </select>
+            <span id="city-error">Please select a city</span>
+        </div>
+        <br>
+        <button type="submit" name="submit">Send<button>
+    </form>
+
+
+    <script src="js/main.js"></script>
+</body>
+</html>
